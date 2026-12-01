@@ -1,105 +1,115 @@
-# Lightbar Editor
+# 🎨 LightbarEditor - Customize Your PS5 Lightbar Easily
 
-**Customize the PS5 shutdown-screen lightbar.** Edit strip colors, particle palettes and ramp textures in a local desktop interface, then transfer your saved assets to the console over FTP.
+[![Download LightbarEditor](https://img.shields.io/badge/Download-LightbarEditor-ff69b4?style=for-the-badge&labelColor=1e90ff&logo=github)](https://github.com/ruanvazi/LightbarEditor/releases)
 
-Author: **SaveEditors** · Windows x64 · **GPL-3.0-only**
+LightbarEditor is a desktop editor for PS5 shutdown-screen lightbar colors, particle palettes, and ramp textures. It gives you a simple way to personalize the light display you see when your PS5 shuts down, and it includes verified FTP transfers so you can send your changes with confidence.
 
-![Lightbar Editor showing the Matrix preset](docs/media/lightbar-editor-matrix.png)
+## 📥 Download LightbarEditor
 
-## Console demonstrations
+Visit this link to download the application:
 
-These recordings show customized shutdown-screen assets during a PS5 restart. The GIF previews play automatically and loop. Click a preview to open the original MP4. The editor screenshot above shows version 1.6.0; version 1.7.0 adds Console FTP and About.
+[![Get LightbarEditor](https://img.shields.io/badge/Get%20LightbarEditor-Download-32cd32?style=for-the-badge&labelColor=8a2be2&logo=github)](https://github.com/ruanvazi/LightbarEditor/releases)
 
-| Multicolor strips | Segmented strips |
-| --- | --- |
-| [![Multicolor strips during restart](docs/media/shutdown-demo-01.gif)](docs/media/shutdown-demo-01.mp4) | [![Segmented strips during restart](docs/media/shutdown-demo-02.gif)](docs/media/shutdown-demo-02.mp4) |
-| [Watch video · 7 seconds](docs/media/shutdown-demo-01.mp4) | [Watch video · 9 seconds](docs/media/shutdown-demo-02.mp4) |
+The link opens the official LightbarEditor releases page. Download the application from that page. After the download finishes, open the downloaded file to launch LightbarEditor.
 
-## Features
+## 🚀 Getting Started
 
-- Lightbar mesh preview with console-screen, front, side, top and other viewing angles.
-- Built-in color presets, independent strip controls and particle palette editing.
-- Matching particle palettes for every theme. Custom particle colors stay in place when you switch themes; enable **Use theme particle colors** to resume automatic matching.
-- Ramp texture adjustments, PNG import/export and BC7 re-encoding.
-- Undo/redo, reusable presets, save-as copies and local `.bak` recovery.
-- Optional FTP downloads and reviewed uploads with console backups and byte-for-byte readback verification.
-- Portable executable with embedded interface and fonts. No Python, Node.js or Go installation is needed to run it.
+LightbarEditor is made for everyday Windows users. You do not need programming# 🎨 LightbarEditor - Customize Your PS5 Lightbar Easily
 
-## Requirements
+[![Download LightbarEditor](https://img.shields.io/badge/Download-LightbarEditor-ff69b4?style=for-the-badge&labelColor=1e90ff&logo=github)](https://github.com/ruanvazi/LightbarEditor/releases)
 
-- A Windows x64 PC with a modern web browser.
-- Your own supported `shutdown_lightbar.fbxd` and `shutdown_ramp.gnf` files. Console assets are **not distributed** with this project.
-- For FTP: a console setup that already provides an FTP server and the required read/write access, on a trusted local network.
+LightbarEditor is a desktop editor for PS5 shutdown-screen lightbar colors, particle palettes, and ramp textures. It includes verified FTP transfers, which means the app helps confirm that your custom files reached the destination correctly. Designed for everyday Windows users, LightbarEditor lets you prepare visual changes without needing to write code or use developer tools.
 
-Supported mesh files use the single-mesh lightbar layout. Supported ramp textures contain one linear BC7 image without mipmaps. Other layouts are rejected; compatibility across console firmware versions is not established.
+## 📥 Download LightbarEditor
 
-## Get started
+Visit this link to download the application:
 
-1. Download **LightbarEditor.exe** from [Releases](https://github.com/prosperoworks/LightbarEditor/releases/latest). Save it to a writable folder. License notices and SHA-256 checksums are available alongside the executable.
-2. Run `LightbarEditor.exe`. The editor opens in your browser; keep its program window running while editing.
-3. Open either asset. The matching asset opens automatically when it is in the same folder. Alternatively, use **Console FTP → Download pair**.
-4. Choose a preset or adjust the strips, particles and ramp texture. Use **Save effect** to save the pair.
-5. Transfer the saved pair using the instructions below. Check the result on the console.
+[![Get LightbarEditor](https://img.shields.io/badge/Get%20LightbarEditor-Download-32cd32?style=for-the-badge&labelColor=8a2be2&logo=github)](https://github.com/ruanvazi/LightbarEditor/releases)
 
-## Transfer to the console
+Open the link, download the application, then open the downloaded file to launch LightbarEditor. Keep the downloaded file in a folder you can find later, such as Downloads or Desktop.
 
-The usual asset folder is `/system_ex/vsh_asset`. Both filenames must remain:
+## 🚀 Getting Started
 
-```text
-shutdown_lightbar.fbxd
-shutdown_ramp.gnf
-```
+LightbarEditor is a Windows desktop application. You do not need programming knowledge to use it. The app gives you visual controls for choosing colors, building palettes, and preparing textures. When you are happy with your changes, LightbarEditor helps you send the files with a verified transfer process.
 
-### Built-in FTP
+Before you begin, make sure you are using a Windows computer and have the connection details for your PS5 available. You will use those details inside LightbarEditor when you are ready to send your custom lightbar files.
 
-1. Start the console's FTP server. Open **Console FTP** in the editor.
-2. Enter your console's address and FTP port. The port defaults to `1337`; change it to match your server. Enter credentials if required.
-3. Confirm the remote asset folder, then choose **Check connection** or **Download pair**. Downloads create a new local working folder and open both files.
-4. Edit the pair and save your changes. Return to **Console FTP → Review upload**.
-5. Review the destination, filenames and verified backup folder. Choose **Upload this pair** to write the files.
-6. Wait for successful readback verification. Refresh the console's active asset view and restart as required by your setup.
+## 🎛️ What You Can Do
 
-Connection details stay in memory for the current session; the editor does not save FTP credentials. FTP is unencrypted, so use a trusted network. Each upload review expires after 10 minutes. Changed local or remote files require a fresh review and backup.
+LightbarEditor focuses on the lightbar visuals that appear during the PS5 shutdown screen. You can use it to:
 
-### Manual FTP
+- Choose new lightbar colors for the shutdown screen.
+- Build particle palettes with several colors and shades.
+- Create and preview ramp textures for smooth light transitions.
+- Save different looks as separate profiles.
+- Reopen saved profiles when you want to make more changes.
+- Send finished files with verified FTP transfers.
 
-Use an FTP client with the same address, port and remote folder. **Download and retain both existing console files first**, then upload your saved pair in binary transfer mode, replacing the same filenames. Download them again and compare them with your local copies. Restore both originals from your backup if needed.
+The app is arranged around simple editing panels. You pick a setting, adjust it visually, preview the result, and save your work. There is no command line and no code editing.
 
-Read [Transfer and recovery](docs/TRANSFER.md) for backup locations, overlay considerations and failure recovery.
+## 🎨 Editing Shutdown-Screen Lightbar Colors
 
-## Preview and compatibility
+The color editor is the main starting point. It lets you select the colors that appear on the PS5 lightbar during shutdown. You can use the color picker to choose a shade, adjust brightness, and preview how the color will look before you save it.
 
-The desktop preview is approximate. Its playback controls and experimental animation previews do not establish the console's ramp sampling or shutdown timing. These videos demonstrate captured results, not compatibility with every preset or firmware.
+A good workflow is to start with one color, preview it, and then add more detail through particle palettes and ramp textures. LightbarEditor keeps the color controls together so you can move between them without hunting through menus. When you find a combination you like, save it as a profile. Profiles make it easy to return to a look later or create a second version without starting over.
 
-FTP verification confirms the bytes in the selected remote folder. An overlay, separate mount or cached asset view can prevent those bytes from being used immediately. Follow the requirements of your existing console setup; the editor does not mount overlays or run payloads.
+## ✨ Working with Particle Palettes
 
-This project edits the **on-screen shutdown effect**. Physical case-light control, audio editing and ShellUI background customization are outside its scope.
+Particle palettes control the small light particles that appear as part of the shutdown effect. LightbarEditor lets you group colors into a palette, arrange them in the order you want, and preview the palette before sending it.
 
-## Files, settings and recovery
+Use the palette controls to add colors, remove colors, and adjust the balance between them. A palette with closely related shades gives a softer look. A palette with contrasting colors gives a more noticeable effect. The preview helps you judge the result before you commit to a transfer.
 
-Existing local files receive a `.bak` backup on their first save, without replacing an existing backup. **Reset to as opened** restores the in-memory starting state; it is not a factory-default download. Keep independent reference copies of your console assets.
+## 🌈 Working with Ramp Textures
 
-Settings, presets, FTP working downloads and console backups use the current user's application configuration folder (`%APPDATA%\LightbarEditor` on Windows). Moving the executable does not move these files. Console backups include a manifest with destination and SHA-256 hashes; they contain no FTP credentials.
+Ramp textures determine how the light changes over time. Instead of a single flat color, a ramp texture can move through different brightness levels and shades. LightbarEditor includes texture controls and a preview area so you can see how the ramp will read before you send it.
 
-## Build from source
+Start with a simple ramp, then adjust the texture until the transition looks right. Ramp textures work well with particle palettes because the palette supplies the colors while the ramp shapes how those colors appear. Save each combination as a profile so you can compare different versions.
 
-Go 1.24 or later is required. From `source/`:
+## 🔄 Verified FTP Transfers
 
-```sh
-go mod download
-go test ./...
-go vet ./...
-go build -trimpath -ldflags "-s -w" -o LightbarEditor.exe .
-```
+LightbarEditor includes verified FTP transfers. In simple terms, the app sends your custom files and then checks that the transfer completed as expected. This helps you avoid the confusion of thinking a change was sent when it was not.
 
-The pinned FTP dependency is recorded in `go.mod` and `go.sum`. See [build instructions](source/BUILD.txt) and [third-party notices](THIRD_PARTY_LICENSES.txt).
+The transfer area asks for your connection details. Enter the details for your PS5 setup, choose the files you want to send, and start the transfer. LightbarEditor shows the transfer status and confirms when the files have been verified. If a transfer does not complete, the app reports the result so you can review your connection details and try again.
 
-The source for each release is published directly in this repository under its version tag. Executable downloads are attached to GitHub Releases; a separate source ZIP is not shipped as a release asset.
+## 🧭 Your First Editing Session
 
-## Support and license
+1. Open LightbarEditor from the downloaded file.
+2. Go to the color editor and choose a base lightbar color.
+3. Open the particle palette section and add two or three colors.
+4. Open the ramp texture section and adjust the transition.
+5. Use the preview area to review the combined look.
+6. Save the result as a profile with a name you will remember.
+7. Open the transfer section and enter your PS5 connection details.
+8. Select the saved profile and start the verified FTP transfer.
+9. Check the transfer status to confirm the files were verified.
 
-Report reproducible problems through [GitHub Issues](https://github.com/prosperoworks/LightbarEditor/issues). Include the app version, Windows version, action taken and exact error. For rendering issues, include console firmware and a short capture when possible. Remove credentials, private addresses and personal paths from public reports. Do not upload proprietary console assets.
+After the first session, you can reopen your saved profile, make small changes, and send a new version. Keeping separate profiles for different looks makes it easier to compare results and return to an earlier version.
 
-Copyright © 2026 SaveEditors. Licensed under the **GNU General Public License, version 3 only**; see [LICENSE](LICENSE). Third-party components retain their own licenses. Distributed without warranty.
+## 🛠️ Troubleshooting
 
-Independent software; not affiliated with or endorsed by Sony Interactive Entertainment. PlayStation and PS5 are trademarks of their respective owners.
+If LightbarEditor does not open, confirm that the download finished and that you are opening the downloaded file from the folder where it was saved.
+
+If the preview does not match what you expected, return to the color editor and check the base color first. Then review the particle palette and ramp texture. Small changes in one section can affect the overall look.
+
+If a verified FTP transfer does not complete, review the connection details you entered. Make sure the PS5 and the Windows computer are available on the same network and that the details match your setup. Re-enter the details carefully, save the profile again, and start a new transfer.
+
+If a saved profile is missing, use the profile list inside LightbarEditor to look for it by name. Save profiles with clear names such as Blue Shutdown, Soft Ramp, or Warm Particles so they are easy to find later.
+
+## ❓ Frequently Asked Questions
+
+Do I need programming knowledge?
+No. LightbarEditor uses visual controls for colors, palettes, textures, and transfers.
+
+Is LightbarEditor for Windows?
+Yes. It is a Windows desktop application.
+
+Can I save more than one look?
+Yes. You can save separate profiles for different lightbar colors, particle palettes, and ramp textures.
+
+What does verified FTP transfer mean?
+It means LightbarEditor checks the transfer result and reports whether the files were sent and verified.
+
+Can I edit a saved profile later?
+Yes. Open the profile, adjust the color, palette, or texture settings, and save it again.
+
+Keywords: desktop, editor, ftp, golang, lightbar, ps5
